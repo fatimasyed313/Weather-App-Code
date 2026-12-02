@@ -1,0 +1,35 @@
+
+# AI Weather Prediction App
+# Beginner Python Project
+
+print("================================")
+print("       WEATHER PREDICTION APP")
+print("================================")
+
+while True:
+
+    print("\nEnter Your Weather Information")
+
+    # Taking user input
+    temperature = float(input("Enter temperature in Celsius: "))
+    humidity = float(input("Enter humidity percentage: "))
+    wind_speed = float(input("Enter wind speed in km/h: "))
+
+    # Checking weather conditions
+
+    if humidity >= 75 and wind_speed <= 20:
+        print("\nWeather Prediction: Rainy Weather 🌧️")
+
+    elif 20 <= temperature <= 35 and humidity <= 50:
+        print("\nWeather Prediction: Sunny Weather ☀️")
+
+    else:
+        print("\nWeather Prediction: Cloudy Weather ☁️")
+
+    # Asking user to continue
+    choice = input("\nDo you want to check again? (yes/no): ")
+
+    if choice.lower() != "yes":
+        print("\nThank you for using Weather App!")
+        print("Have a nice day! 🌤️")
+        break
